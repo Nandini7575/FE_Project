@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlantHub | Responsive Plant Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Background Layer (Humans hugging plants) -->
+  <div class="app-background" id="appBackground"></div>
+
+  <!-- Shop Section -->
+  <div id="shop" class="shop-container">
+  <!-- Header -->
+  <header class="glass-header">
+    <div class="logo">
+      <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=150&q=80" alt="PlantHub Logo" class="logo-img">
+      <h1>PlantHub</h1>
+    </div>
+    <div class="header-actions">
+      <button id="homeBtn" class="home-btn" onclick="goHome()">Home</button>
+      <div class="user-status">
+        <span class="user-avatar">🌿</span>
+        <span class="logged-in-text">Logged In</span>
+      </div>
+      <div class="cart-trigger" id="cartTrigger">
+        🛒 Cart <span class="cart-badge" id="cartBadge">0</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <main class="main-layout">
+    <!-- Left Sidebar -->
+    <aside class="sidebar glass-panel">
+      <h2>Categories</h2>
+      <ul id="categoryList" class="category-list">
+        <!-- Categories injected via JS -->
+      </ul>
+    </aside>
+
+    <!-- Center Product Grid -->
+    <section class="products-section">
+      <div id="welcomeMessage" class="welcome-wrapper">
+        <div class="css-heart">
+          <div class="css-heart-shape"></div>
+          <div class="css-heart-content">
+            <h2 class="welcome-quote">"Grow plants, grow happiness."</h2>
+            <p class="welcome-subtitle">Explore nature. Choose your plants.</p>
+          </div>
+        </div>
+      </div>
+      <div class="grid-container" id="productGrid" style="display: none;">
+        <!-- Products injected via JS -->
+      </div>
+    </section>
+
+    <!-- Right Cart Sidebar -->
+    <aside class="cart-sidebar glass-panel" id="cartSidebar">
+      <h2>Your Cart</h2>
+      <div class="cart-items-container" id="cartItemsContainer">
+        <p class="empty-cart-msg">Your cart is empty.</p>
+        <!-- Cart Items injected via JS -->
+      </div>
+      <div class="cart-footer">
+        <div class="cost-row">
+          <span>Subtotal:</span>
+          <span id="cartSubtotal">₹0.00</span>
+        </div>
+        <div class="cost-row">
+          <span>GST (18%):</span>
+          <span id="cartGST">₹0.00</span>
+        </div>
+        <div class="cost-row total-row">
+          <span>Total:</span>
+          <span id="cartTotal">₹0.00</span>
+        </div>
+        <button class="checkout-btn">Checkout</button>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer class="glass-footer">
+    <div class="footer-left" id="footerCats">
+      <!-- Injected via JS -->
+    </div>
+    <div class="footer-center">
+      <p>&copy; 2026 PlantHub Store. All rights reserved.</p>
+    </div>
+    <div class="footer-right">
+      <a href="#">About Us</a>
+      <a href="#">Contact</a>
+      <a href="#">Privacy</a>
+    </div>
+  </footer>
+  </div>
+
+  <!-- Popup Overlay for Hover Effect within center -->
+  <div class="overlay-backdrop" id="overlayBackdrop"></div>
+  <div class="product-popup-card" id="productPopupCard">
+    <button class="close-popup" id="closePopupBtn">&times;</button>
+    <div class="popup-content" id="popupContent">
+      <!-- Injected via JS -->
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
